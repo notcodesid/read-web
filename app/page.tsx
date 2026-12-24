@@ -9,6 +9,7 @@ import FaqSection from "@/components/FaqSection";
 import CtaSection from "@/components/CtaSection";
 import Footer from "@/components/Footer";
 import PlansSection from "@/components/PlansSection";
+import { SITE_URL } from "@/lib/blog";
 
 export const metadata: Metadata = {
   title: "Read — A Minimalist Long-Form Essay & Article Reader",
@@ -28,24 +29,23 @@ export const metadata: Metadata = {
     title: "Read — A Minimalist Long-Form Essay & Article Reader",
     description:
       "Save the articles you love and read one a day, picked for the time you have. Calm paperback typography, highlights and notes, and Lock In to keep other apps away while you read.",
-    images: ["https://read.notcodesid.com/og.png"],
+    images: [`${SITE_URL}/og.png`],
   },
 };
 
 export default function Home() {
-  const siteUrl = "https://read.notcodesid.com";
   const websiteJsonLd = {
     "@context": "https://schema.org",
     "@type": "WebSite",
     name: "Read",
-    url: siteUrl,
+    url: SITE_URL,
   };
   const orgJsonLd = {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: "Read",
-    url: siteUrl,
-    logo: `${siteUrl}/icon.png`,
+    url: SITE_URL,
+    logo: `${SITE_URL}/icon.png`,
   };
   const appJsonLd = {
     "@context": "https://schema.org",
@@ -53,7 +53,7 @@ export default function Home() {
     name: "Read",
     applicationCategory: "LifestyleApplication",
     operatingSystem: "iOS",
-    url: siteUrl,
+    url: SITE_URL,
     offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
   };
   const faqJsonLd = {

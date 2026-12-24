@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import { posts } from "@/lib/blog";
+import { posts, SITE_URL } from "@/lib/blog";
 
 export const metadata: Metadata = {
   title: "Blog",
@@ -20,17 +20,16 @@ export const metadata: Metadata = {
 };
 
 export default function BlogIndex() {
-  const siteUrl = "https://read.notcodesid.com";
   const blogJsonLd = {
     "@context": "https://schema.org",
     "@type": "Blog",
     name: "Read Blog — Notes on reading",
-    url: `${siteUrl}/blog`,
+    url: `${SITE_URL}/blog`,
     blogPost: posts.map((p) => ({
       "@type": "BlogPosting",
       headline: p.title,
       description: p.dek,
-      url: `${siteUrl}/blog/${p.slug}`,
+      url: `${SITE_URL}/blog/${p.slug}`,
       datePublished: p.datePublished,
       author: { "@type": "Person", name: p.author },
     })),

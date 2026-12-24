@@ -10,7 +10,8 @@ export type BlogPostMeta = {
   originalUrl: string;
 };
 
-export const SITE_URL = "https://read.notcodesid.com";
+/** Where the site lives. Everything that needs the full address takes it from here. */
+export const SITE_URL = "https://read-topaz.vercel.app";
 
 export const posts: BlogPostMeta[] = [
   {

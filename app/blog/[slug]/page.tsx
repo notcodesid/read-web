@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import { getPost, posts } from "@/lib/blog";
+import { getPost, posts, SITE_URL } from "@/lib/blog";
 
 export function generateStaticParams() {
   return posts.map((p) => ({ slug: p.slug }));
@@ -38,7 +38,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title: post.title,
       description: post.dek,
-      images: ["https://read.notcodesid.com/og.png"],
+      images: [`${SITE_URL}/og.png`],
     },
   };
 }
@@ -55,7 +55,6 @@ export default async function BlogPost({
   const post = getPost(slug);
   if (!post) notFound();
 
-  const siteUrl = "https://read.notcodesid.com";
   const blogPostingJsonLd = {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
@@ -63,17 +62,17 @@ export default async function BlogPost({
     description: post.dek,
     datePublished: post.datePublished,
     dateModified: post.dateModified,
-    author: { "@type": "Person", name: post.author, url: siteUrl },
-    publisher: { "@type": "Organization", name: "Read", url: siteUrl, logo: `${siteUrl}/icon.png` },
-    mainEntityOfPage: `${siteUrl}/blog/${post.slug}`,
+    author: { "@type": "Person", name: post.author, url: SITE_URL },
+    publisher: { "@type": "Organization", name: "Read", url: SITE_URL, logo: `${SITE_URL}/icon.png` },
+    mainEntityOfPage: `${SITE_URL}/blog/${post.slug}`,
   };
   const breadcrumbJsonLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: siteUrl },
-      { "@type": "ListItem", position: 2, name: "Blog", item: `${siteUrl}/blog` },
-      { "@type": "ListItem", position: 3, name: post.title, item: `${siteUrl}/blog/${post.slug}` },
+      { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+      { "@type": "ListItem", position: 2, name: "Blog", item: `${SITE_URL}/blog` },
+      { "@type": "ListItem", position: 3, name: post.title, item: `${SITE_URL}/blog/${post.slug}` },
     ],
   };
 
@@ -257,7 +256,7 @@ export default async function BlogPost({
                 try read on testflight
               </a>
               <a
-                href="https://read.notcodesid.com/"
+                href={SITE_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 border border-white/20 px-5 py-2.5 rounded-full text-sm hover:bg-white/10 transition-colors"

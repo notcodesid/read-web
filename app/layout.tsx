@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Analytics } from "@vercel/analytics/next";
 import { Inter } from "next/font/google";
+import { SITE_URL } from "@/lib/blog";
 import "./globals.css";
 
 const inter = Inter({
@@ -8,8 +9,6 @@ const inter = Inter({
   variable: "--font-inter",
   display: "swap",
 });
-
-const SITE_URL = "https://read.notcodesid.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
