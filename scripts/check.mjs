@@ -25,7 +25,7 @@ for (const page of pages) {
   if (h1 !== 1) errors.push(`${page}: ${h1} <h1> elements`);
   if (!/<title>[^<]+<\/title>/.test(html)) errors.push(`${page}: no <title>`);
   if (!/<meta name="description" content="[^"]+">/.test(html)) errors.push(`${page}: no meta description`);
-  if (page !== '404.html' && !/<link rel="canonical" href="https:\/\/budread\.site[^"]*">/.test(html)) errors.push(`${page}: no canonical`);
+  if (page !== '404.html' && !/<link rel="canonical" href="https:\/\/www\.budread\.site[^"]*">/.test(html)) errors.push(`${page}: no canonical`);
   for (const [, url] of html.matchAll(/(?:href|src)="(\/[^"]*)"/g)) {
     if (redirects.has(url)) continue;
     if (!fileFor(url)) errors.push(`${page}: broken link ${url}`);
@@ -55,7 +55,7 @@ for (const page of pages) {
 }
 
 const sitemap = readFileSync(join(root, 'sitemap.xml'), 'utf8');
-for (const [, loc] of sitemap.matchAll(/<loc>https:\/\/budread\.site([^<]*)<\/loc>/g)) {
+for (const [, loc] of sitemap.matchAll(/<loc>https:\/\/www\.budread\.site([^<]*)<\/loc>/g)) {
   if (!fileFor(loc || '/')) errors.push(`sitemap.xml: no page for ${loc}`);
 }
 for (const f of ['robots.txt', 'llms.txt', 'og.png', 'favicon.ico']) {

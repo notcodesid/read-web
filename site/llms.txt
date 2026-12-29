@@ -17,7 +17,7 @@ Bud is not a read-later list. It gives you someone to read with.
 ## Links
 
 - [App Store](https://apps.apple.com/app/read-what-you-want/id6776375183): download Bud
-- [Is there an app with a reading buddy?](https://budread.site/reading-buddy-app): how Bud compares with book clubs, habit trackers, and read-later apps
-- [Support](https://budread.site/support): sign-in, adding articles, highlights, deleting your account
-- [Privacy](https://budread.site/privacy): what the app collects and how to delete it
+- [Is there an app with a reading buddy?](https://www.budread.site/reading-buddy-app): how Bud compares with book clubs, habit trackers, and read-later apps
+- [Support](https://www.budread.site/support): sign-in, adding articles, highlights, deleting your account
+- [Privacy](https://www.budread.site/privacy): what the app collects and how to delete it
 - [Instagram](https://www.instagram.com/bud.read/): @bud.read
