@@ -25,6 +25,7 @@
 <meta name="twitter:description" content="Bud gives you Dash, a reading buddy who sits with you and asks for one more page. A quiet reader for essays and articles.">
 <meta name="twitter:image" content="https://budread.site/og.png">
 <link rel="stylesheet" href="/styles.css">
+<script>if("IntersectionObserver" in window)document.documentElement.classList.add("js")</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -137,36 +138,48 @@
 <main id="main">
 <section class="hero">
   <div class="wrap">
-    <div class="hero-head">
-      <h1>One more page?</h1>
-    </div>
-    <div class="hero-dash">
-      <img src="/img/dash-book.webp" width="428" height="527" alt="Dash, a small sandy meerkat with a cream belly, holding a blue book and waving" fetchpriority="high">
-    </div>
-    <div class="hero-body">
+    <div class="hero-copy">
+      <h1><span class="w" style="--i:0">One</span> <span class="w" style="--i:1">more</span> <span class="w" style="--i:2">page?</span></h1>
       <p class="lede">Bud is a reading buddy for your iPhone. Dash sits with you, asks for one more page, and is happy whenever you come back. No scolding. Just one more page.</p>
       <div class="cta">
         <a class="badge" href="https://apps.apple.com/app/read-what-you-want/id6776375183"><img src="/img/app-store-badge.svg" width="180" height="60" alt="Download on the App Store"></a>
         <p class="small">Free · iPhone</p>
       </div>
     </div>
+    <div class="stage">
+      <div class="glow" aria-hidden="true"></div>
+      <div aria-hidden="true">
+        <div class="cover" style="--x:3%;--y:6%;--r:-12deg;--w:132px;--bg:var(--navy);--fg:var(--cream);--i:0;--fx:-160px;--fy:-60px;--fr:-30deg;--dx:8px;--dy:-14px;--dr:2deg;--dd:9s"><span>Self-Reliance</span></div>
+        <div class="cover" style="--x:73%;--y:2%;--r:10deg;--w:124px;--bg:var(--brick);--fg:var(--cream);--i:1;--fx:160px;--fy:-80px;--fr:30deg;--dx:-6px;--dy:-12px;--dr:-2deg;--dd:10s"><span>Of Idleness</span></div>
+        <div class="cover" style="--x:79%;--y:48%;--r:-8deg;--w:112px;--bg:var(--lav);--i:2;--fx:180px;--fy:40px;--fr:-20deg;--dx:-8px;--dy:10px;--dr:-3deg;--dd:8s"><span>On Cats and Dogs</span></div>
+        <div class="cover" style="--x:-1%;--y:55%;--r:8deg;--w:114px;--bg:var(--peach);--i:3;--fx:-180px;--fy:60px;--fr:25deg;--dx:8px;--dy:-10px;--dr:3deg;--dd:11s"><span>A Piece of Chalk</span></div>
+        <div class="cover" style="--x:64%;--y:74%;--r:14deg;--w:100px;--bg:var(--sage);--i:4;--fx:120px;--fy:160px;--fr:35deg;--dx:-6px;--dy:-8px;--dr:2deg;--dd:7.5s;--z:3"><span>Walking</span></div>
+        <div class="cover far" style="--x:36%;--y:-3%;--r:-5deg;--w:84px;--bg:#FAF1E1;--i:5;--fx:0px;--fy:-140px;--fr:-15deg;--dx:5px;--dy:8px;--dr:-2deg;--dd:12s"><span>On Saving Time</span></div>
+        <div class="cover hide-sm" style="--x:16%;--y:82%;--r:-10deg;--w:92px;--bg:#FAF1E1;--i:6;--fx:-100px;--fy:160px;--fr:-25deg;--dx:6px;--dy:-8px;--dr:2deg;--dd:10s;--z:3"><span>On Lying in Bed</span></div>
+      </div>
+      <div class="dash-hero"><img src="/img/dash-book.webp" width="428" height="527" alt="Dash, a small sandy meerkat with a cream belly, holding a blue book and waving" fetchpriority="high"></div>
+    </div>
   </div>
 </section>
 
-<section class="section problem" aria-labelledby="why">
-  <div class="wrap narrow">
-    <h2 class="eyebrow" id="why">Why Bud</h2>
-    <p>Reading alone is easy to put off. You save the essay, you mean to read it, the day goes. Bud does not give you a bigger list. Bud gives you someone to read with.</p>
+<section class="section why" aria-labelledby="why">
+  <div class="wrap">
+    <div class="reveal">
+      <h2 class="eyebrow" id="why">Why Bud</h2>
+      <p class="lead">Reading alone is easy to put off. You save the essay, you mean to read it, the day goes.</p>
+      <p class="big">Bud does not give you a bigger list. Bud gives you <span class="hl">someone to read with.</span></p>
+    </div>
+    <div class="why-dash reveal" style="--i:2"><img src="/img/dash-proud.webp" width="390" height="452" alt="Dash smiling with his eyes closed, giving a thumbs up" loading="lazy"></div>
   </div>
 </section>
 
 <section class="section cream" aria-labelledby="meet-dash">
   <div class="wrap meet">
-    <picture class="meet-art">
-      <source type="image/avif" srcset="/img/dash-covers-560.avif 560w, /img/dash-covers-840.avif 840w, /img/dash-covers-1120.avif 1120w, /img/dash-covers-1600.avif 1600w" sizes="(max-width: 860px) calc(100vw - 48px), 560px">
-      <img src="/img/dash-covers-840.webp" srcset="/img/dash-covers-560.webp 560w, /img/dash-covers-840.webp 840w, /img/dash-covers-1120.webp 1120w, /img/dash-covers-1600.webp 1600w" sizes="(max-width: 860px) calc(100vw - 48px), 560px" width="1600" height="1125" alt="Dash reading his blue book while essay covers like Self-Reliance and Of Idleness float around him" loading="lazy" decoding="async">
+    <picture class="meet-art reveal">
+      <source type="image/avif" srcset="/img/dash-covers-560.avif 560w, /img/dash-covers-840.avif 840w, /img/dash-covers-1120.avif 1120w, /img/dash-covers-1600.avif 1600w" sizes="(max-width: 900px) calc(100vw - 48px), 600px">
+      <img src="/img/dash-covers-840.webp" srcset="/img/dash-covers-560.webp 560w, /img/dash-covers-840.webp 840w, /img/dash-covers-1120.webp 1120w, /img/dash-covers-1600.webp 1600w" sizes="(max-width: 900px) calc(100vw - 48px), 600px" width="1600" height="1125" alt="Dash reading his blue book while essay covers like Self-Reliance and Of Idleness float around him" loading="lazy" decoding="async">
     </picture>
-    <div>
+    <div class="reveal" style="--i:1">
       <h2 id="meet-dash">Meet Dash</h2>
       <p class="lede">Dash is a small meerkat with a blue book. He wants to know how it ends. When you come back after a week, he is not angry. He is happy you came back. One page is enough to start.</p>
     </div>
@@ -175,19 +188,33 @@
 
 <section class="section" id="how-it-works" aria-labelledby="how">
   <div class="wrap">
-    <h2 id="how">How it works</h2>
+    <h2 id="how" class="how-head reveal">How it works</h2>
     <ol class="steps">
-      <li>
-        <div class="phone"><img src="/img/screen-bring.webp" width="402" height="874" alt="Bud screen where Dash asks for your first article, with a Paste a link button" loading="lazy"></div>
-        <h3>Bring an essay or article you want to read.</h3>
+      <li class="step step-1">
+        <div class="step-visual reveal">
+          <div class="phone tilt-l"><img src="/img/screen-bring.webp" width="402" height="874" alt="Bud screen where Dash asks for your first article, with a Paste a link button" loading="lazy"></div>
+          <div class="floaty c1" aria-hidden="true"><div class="link-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>Paste a link</div></div>
+          <div class="floaty c2" aria-hidden="true"><div class="cover" style="position:relative;--w:96px;--r:-10deg;--bg:var(--navy);--fg:var(--cream);left:0;top:0"><span>Self-Reliance</span></div></div>
+        </div>
+        <div class="step-text reveal" style="--i:1"><span class="step-num" aria-hidden="true">1</span><h3>Bring an essay or article you want to read.</h3></div>
       </li>
-      <li>
-        <div class="phone"><img src="/img/screen-reader.webp" width="402" height="874" alt="Bud's reader showing the essay What to Do by Paul Graham in clean serif text" loading="lazy"></div>
-        <h3>Read it in a quiet, clean reader. No feed shouting at you.</h3>
+      <li class="step step-2">
+        <div class="step-visual reveal">
+          <div class="phone tilt-r"><img src="/img/screen-reader.webp" width="402" height="874" alt="Bud's reader showing the essay What to Do by Paul Graham in clean serif text" loading="lazy"></div>
+        </div>
+        <div class="step-text reveal" style="--i:1"><span class="step-num" aria-hidden="true">2</span><h3>Read it in a quiet, clean reader. No feed shouting at you.</h3></div>
       </li>
-      <li>
-        <div class="phone"><img src="/img/screen-highlight.webp" width="402" height="874" alt="The line Make good new things highlighted in yellow in Bud's reader" loading="lazy"></div>
-        <h3>Dash asks for one more page. Highlight the lines that stay with you.</h3>
+      <li class="step step-3">
+        <div class="step-visual reveal">
+          <figure class="paper" style="margin:0">
+            <div class="by">Paul Graham · What to Do</div>
+            <p>So what should one do? One should help people, and take care of the world. Those two are obvious. But is there anything else? When I ask that, the answer that pops up is <mark>Make good new things.</mark></p>
+            <div class="swatches" aria-hidden="true"><i style="background:#F8C33B"></i><i style="background:#5DC27E"></i><i style="background:#6FA8EC"></i><i style="background:#F07FA0"></i><i style="background:#B79AE8"></i></div>
+            <figcaption class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">A line highlighted in Bud's reader</figcaption>
+          </figure>
+          <div class="paper-dash" aria-hidden="true"><span class="bubble">One more page?</span><img src="/img/dash-happy.webp" width="400" height="361" alt="" loading="lazy"></div>
+        </div>
+        <div class="step-text reveal" style="--i:1"><span class="step-num" aria-hidden="true">3</span><h3>Dash asks for one more page. Highlight the lines that stay with you.</h3></div>
       </li>
     </ol>
   </div>
@@ -195,75 +222,84 @@
 
 <section class="section cream" aria-labelledby="features">
   <div class="wrap">
-    <h2 id="features">What is inside</h2>
-    <ul class="features">
-      <li>Quiet, clean reader for long essays and articles</li>
-      <li>Highlights and notes</li>
-      <li>Daily pick, so you know where to start</li>
-      <li>Streaks that make coming back feel good</li>
-      <li>Offline reading</li>
-      <li>Pick up where you left off</li>
+    <h2 id="features" class="reveal">What is inside</h2>
+    <ul class="bento" style="list-style:none;padding:0">
+      <li class="feat wide reveal"><div class="feat-text"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C10.2 5 7.6 4.5 4 4.6v13.2c3.6-.1 6.2.4 8 1.9 1.8-1.5 4.4-2 8-1.9V4.6c-3.6-.1-6.2.4-8 1.9Z"/><path d="M12 6.5v13.2"/></svg></span><h3>Quiet, clean reader for long essays and articles</h3></div><div class="mini-reader" aria-hidden="true"><b>What to Do</b>So what should one do? One should help people, and take care of the world.<i style="width:92%"></i><i style="width:84%"></i><i style="width:60%"></i></div></li>
+      <li class="feat reveal" style="--i:1"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.5 4.5 5 5L10 19H5v-5l9.5-9.5Z"/><path d="M4 21h16"/></svg></span><p class="hl-sample" aria-hidden="true">the answer that pops up is <mark>Make good new things.</mark></p><h3>Highlights and notes</h3></li>
+      <li class="feat reveal" style="--i:0"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3.5"/><path d="M8 3v4M16 3v4M3.5 10h17"/><circle cx="12" cy="15" r="1.8" fill="currentColor" stroke="none"/></svg></span><h3>Daily pick, so you know where to start</h3></li>
+      <li class="feat reveal" style="--i:1"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21c3.9 0 6.5-2.6 6.5-6.2 0-3.9-3-6.3-4.3-9.8-1.9 1.6-2.9 3.6-2.9 5.6-1.2-.6-2-1.8-2.3-3.2C7.4 9.2 5.5 11.6 5.5 14.8 5.5 18.4 8.1 21 12 21Z"/><path d="M12 21c-1.6 0-2.8-1.2-2.8-2.9 0-1.8 1.5-2.8 2.8-4.6 1.3 1.8 2.8 2.8 2.8 4.6 0 1.7-1.2 2.9-2.8 2.9Z"/></svg></span><h3>Streaks that make coming back feel good</h3></li>
+      <li class="feat reveal" style="--i:2"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 13.5 4 11l1.6-1.6 7.4.6 3.6-3.6c.9-.9 2.4-1 3.1-.3.7.7.6 2.2-.3 3.1L15.8 12.8l.6 7.4L14.8 21.8l-2.5-6.5"/><path d="m7.5 16.5-2 2M9 18l-1 1"/></svg></span><h3>Offline reading</h3></li>
+      <li class="feat full reveal"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h11v17L12 16.5 6.5 20.5v-17Z"/></svg></span><h3>Pick up where you left off</h3><div class="progress" aria-hidden="true"><i></i></div></li>
     </ul>
   </div>
 </section>
 
 <section class="section who" aria-labelledby="who">
-  <div class="wrap narrow">
-    <h2 class="eyebrow" id="who">Who it is for</h2>
-    <blockquote>
-      <p>For the person who saves 30 articles a week and reads none of them.</p>
-      <p>For the phone reader, not the disciplined Kindle reader.</p>
-    </blockquote>
+  <div class="wrap">
+    <div class="reveal">
+      <h2 class="eyebrow" id="who">Who it is for</h2>
+      <div class="who-lines">
+        <p>For the person who saves <strong>30 articles a week</strong> and reads none of them.</p>
+        <p>For the phone reader, not the disciplined Kindle reader.</p>
+      </div>
+    </div>
+    <div class="pile reveal" style="--i:2" aria-hidden="true">
+      <img class="dash-peek" src="/img/dash-peek.webp" width="316" height="340" alt="" loading="lazy">
+        <div class="cover" style="--x:6%;--y:50%;--r:-9deg;--w:150px;--bg:var(--navy);--fg:var(--cream);--i:0;--fx:0;--fy:0;--fr:0;--dx:0px;--dy:-6px;--dr:-1deg;--dd:9s;--z:1"><span>Self-Reliance</span></div>
+        <div class="cover" style="--x:52%;--y:46%;--r:8deg;--w:150px;--bg:var(--brick);--fg:var(--cream);--i:1;--fx:0;--fy:0;--fr:0;--dx:0px;--dy:-8px;--dr:1deg;--dd:11s;--z:1"><span>Of Idleness</span></div>
+        <div class="cover" style="--x:28%;--y:60%;--r:-2deg;--w:150px;--bg:var(--sage);--i:2;--fx:0;--fy:0;--fr:0;--dx:0px;--dy:-5px;--dr:1deg;--dd:8s;--z:2"><span>Walking</span></div>
+    </div>
   </div>
 </section>
 
 <section class="section" id="faq" aria-labelledby="faq-title">
-  <div class="wrap narrow">
-    <h2 id="faq-title">Questions</h2>
-    <div class="faq">
+  <div class="wrap" style="max-width:820px">
+    <h2 id="faq-title" class="reveal">Questions</h2>
+    <div class="reveal" style="--i:1"><div class="faq">
       <details open>
         <summary><h3>What is Bud?</h3></summary>
         <p>Bud is a reading buddy app for iPhone. Dash, a small meerkat with a blue book, sits with you while you read essays and articles, asks for one more page, and is happy whenever you come back.</p>
       </details>
-      <details open>
+      <details>
         <summary><h3>How does Bud help me read more?</h3></summary>
         <p>One page at a time, with no guilt. Dash picks one read for today, sends a friendly nudge at the time you choose, and keeps your place, so starting again is easy. Miss a week and he is just glad you are back.</p>
       </details>
-      <details open>
+      <details>
         <summary><h3>Is Bud free?</h3></summary>
         <p>Yes. Bud is free on the App Store. There are no ads and nothing to buy inside the app.</p>
       </details>
-      <details open>
+      <details>
         <summary><h3>Is Bud on Android?</h3></summary>
         <p>Not yet. Bud is iPhone only for now.</p>
       </details>
-      <details open>
+      <details>
         <summary><h3>What can I read in Bud?</h3></summary>
         <p>Essays and articles you bring. Paste a link, or share a page to Bud from Safari or another app, and it opens in Bud's quiet reader. A few good essays come with the app, so you can start right away.</p>
       </details>
-      <details open>
+      <details>
         <summary><h3>How is Bud different from a read-later app?</h3></summary>
         <p>Those give you a list. Bud gives you a buddy. Instead of a bigger pile to feel bad about, Dash helps you read one thing today, one page at a time.</p>
       </details>
-    </div>
+    </div></div>
     <p class="more">Looking for a reading buddy? Read <a href="/reading-buddy-app">Is there an app with a reading buddy?</a></p>
   </div>
 </section>
 
 <section class="final" aria-labelledby="final">
-  <div class="wrap">
+  <div class="wrap reveal">
     <h2 id="final">Bud. A buddy for your reading habit.</h2>
     <div class="cta">
       <a class="badge" href="https://apps.apple.com/app/read-what-you-want/id6776375183"><img src="/img/app-store-badge.svg" width="180" height="60" alt="Download on the App Store"></a>
       <p class="small">Instagram <a class="insta" href="https://www.instagram.com/bud.read/">@bud.read</a></p>
     </div>
   </div>
-  <picture class="final-art">
-      <source type="image/avif" srcset="/img/dash-hungry-640.avif 640w, /img/dash-hungry-1120.avif 1120w, /img/dash-hungry-1600.avif 1600w, /img/dash-hungry-2240.avif 2240w" sizes="(max-width: 1600px) 100vw, 1600px">
-      <img src="/img/dash-hungry-1120.webp" srcset="/img/dash-hungry-640.webp 640w, /img/dash-hungry-1120.webp 1120w, /img/dash-hungry-1600.webp 1600w, /img/dash-hungry-2240.webp 2240w" sizes="(max-width: 1600px) 100vw, 1600px" width="2240" height="1493" alt="Dash licking his lips among essay covers, with the words: Dash is hungry for good reads." loading="lazy" decoding="async">
+  <picture class="final-art reveal-art">
+    <source type="image/avif" srcset="/img/dash-hungry-640.avif 640w, /img/dash-hungry-1120.avif 1120w, /img/dash-hungry-1600.avif 1600w, /img/dash-hungry-2240.avif 2240w" sizes="(max-width: 1168px) 100vw, 1120px">
+    <img src="/img/dash-hungry-1120.webp" srcset="/img/dash-hungry-640.webp 640w, /img/dash-hungry-1120.webp 1120w, /img/dash-hungry-1600.webp 1600w, /img/dash-hungry-2240.webp 2240w" sizes="(max-width: 1168px) 100vw, 1120px" width="2240" height="1493" alt="Dash licking his lips among essay covers, with the words: Dash is hungry for good reads." loading="lazy" decoding="async">
   </picture>
 </section>
 </main>
+<script>(function(){var d=document.documentElement;if(!("IntersectionObserver" in window)){return;}var els=[].slice.call(document.querySelectorAll(".reveal,.reveal-art"));var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});},{rootMargin:"0px 0px -8% 0px",threshold:0.12});els.forEach(function(el){io.observe(el);});})();</script>
 <footer class="site-footer">
   <div class="wrap">
     <nav aria-label="Footer">
