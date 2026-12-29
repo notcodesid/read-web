@@ -7,7 +7,7 @@ Bud is not a read-later list. It gives you someone to read with.
 ## Facts
 
 - Platform: iPhone only for now. Not on Android.
-- Price: free on the App Store. No ads, nothing to buy inside the app.
+- Availability: currently free to try through the TestFlight beta for iPhone.
 - What you read: essays and articles you bring, by pasting a link or sharing a page to Bud. A few essays come with the app.
 - Features: a quiet, clean reader for long essays and articles; highlights and notes; a daily pick so you know where to start; streaks that make coming back feel good; offline reading; pick up where you left off.
 - Dash: picks one read for today, sends a friendly nudge at the time you choose, keeps your place, and never scolds. After a week away he says he kept your spot.
@@ -16,7 +16,7 @@ Bud is not a read-later list. It gives you someone to read with.
 
 ## Links
 
-- [App Store](https://apps.apple.com/app/read-what-you-want/id6776375183): download Bud
+- [TestFlight beta](https://testflight.apple.com/join/cmbsq8e5): try the current Bud beta
 - [Is there an app with a reading buddy?](https://www.budread.site/reading-buddy-app): how Bud compares with book clubs, habit trackers, and read-later apps
 - [Support](https://www.budread.site/support): sign-in, adding articles, highlights, deleting your account
 - [Privacy](https://www.budread.site/privacy): what the app collects and how to delete it

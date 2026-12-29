@@ -34,7 +34,7 @@ p{margin:0 0 1em}
 .nav{display:flex;gap:6px;align-items:center}
 .nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;padding:8px 14px;border-radius:999px;transition:background-color .2s var(--ease-out)}
 .nav a:hover{background:rgba(43,18,12,.08)}
-.page .site-header{background:var(--paper);border-bottom:1px solid var(--line)}
+.page .site-header{background:var(--paper);border-bottom:0}
 
 /* buttons & press */
 .badge{display:inline-block;line-height:0;border-radius:14px;transition:transform .5s var(--snap),box-shadow .3s var(--ease-out);box-shadow:0 10px 24px -12px rgba(0,0,0,.6)}
@@ -164,12 +164,12 @@ p{margin:0 0 1em}
 .final-art img{width:100%;aspect-ratio:2240/1493}
 
 /* footer */
-.site-footer{background:var(--ink);color:var(--sand);padding:32px 0;font-size:15px}
+.site-footer{background:var(--coral-hot);color:var(--ink);padding:32px 0;font-size:15px}
 .site-footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
 .site-footer nav{display:flex;gap:6px 18px;flex-wrap:wrap}
 .site-footer .copy{margin:0}
-.site-footer a{color:var(--cream);text-decoration:none}
-.site-footer a:hover{text-decoration:underline;color:#fff}
+.site-footer a{color:var(--ink);text-decoration:none}
+.site-footer a:hover{text-decoration:underline;color:var(--ink-2)}
 
 /* inner pages */
 .doc{padding:64px 0 96px}
@@ -264,3 +264,14 @@ table.compare{width:100%;border-collapse:collapse;margin:16px 0 8px;font-size:16
   }
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.faq details::details-content{transition:none}}
+
+/* Current Bud builds are distributed through TestFlight. */
+.beta-button{display:inline-flex;align-items:center;justify-content:center;gap:24px;min-height:48px;padding:8px 0;border-radius:0;background:transparent;color:var(--ink);font-size:16px;font-weight:700;text-decoration:none;transition:color .2s}
+.beta-button:hover{background:transparent;color:var(--ink-2);text-decoration:underline;text-underline-offset:5px}
+.beta-button:active{transform:translateY(0)}
+.beta-button span{font-size:22px;line-height:1}
+@media(prefers-reduced-motion:reduce){.beta-button{transition:none}.beta-button:hover{transform:none}}
+
+.final:has(>.footer-top){padding-top:0}
+.final>.footer-top{padding:32px 0 72px;text-align:left}
+@media(max-width:700px){.final>.footer-top{padding-bottom:48px}}
