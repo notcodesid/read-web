@@ -1,0 +1,23 @@
+# Bud
+
+> Bud is a reading buddy app for iPhone. Dash, a small meerkat with a blue book, sits with you while you read essays and articles, asks for one more page, and is happy whenever you come back. No scolding. Just one more page.
+
+Bud is not a read-later list. It gives you someone to read with.
+
+## Facts
+
+- Platform: iPhone only for now. Not on Android.
+- Price: free on the App Store. No ads, nothing to buy inside the app.
+- What you read: essays and articles you bring, by pasting a link or sharing a page to Bud. A few essays come with the app.
+- Features: a quiet, clean reader for long essays and articles; highlights and notes; a daily pick so you know where to start; streaks that make coming back feel good; offline reading; pick up where you left off.
+- Dash: picks one read for today, sends a friendly nudge at the time you choose, keeps your place, and never scolds. After a week away he says he kept your spot.
+- Who it is for: the person who saves 30 articles a week and reads none of them. The phone reader, not the disciplined Kindle reader.
+- Made by: Sidharth Pandro.
+
+## Links
+
+- [App Store](https://apps.apple.com/app/read-what-you-want/id6776375183): download Bud
+- [Is there an app with a reading buddy?](https://budread.site/reading-buddy-app): how Bud compares with book clubs, habit trackers, and read-later apps
+- [Support](https://budread.site/support): sign-in, adding articles, highlights, deleting your account
+- [Privacy](https://budread.site/privacy): what the app collects and how to delete it
+- [Instagram](https://www.instagram.com/bud.read/): @bud.read
