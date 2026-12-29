@@ -30,6 +30,11 @@ for (const page of pages) {
     if (redirects.has(url)) continue;
     if (!fileFor(url)) errors.push(`${page}: broken link ${url}`);
   }
+  for (const [, set] of html.matchAll(/srcset="([^"]+)"/g)) {
+    for (const url of set.split(',').map((s) => s.trim().split(/\s+/)[0])) {
+      if (!fileFor(url)) errors.push(`${page}: missing srcset image ${url}`);
+    }
+  }
   for (const [, id] of html.matchAll(/href="#([^"]+)"/g)) {
     if (!html.includes(`id="${id}"`)) errors.push(`${page}: missing anchor #${id}`);
   }

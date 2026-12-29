@@ -43,9 +43,9 @@ p{margin:0 0 1em}
 .section.cream{background:var(--cream)}
 .narrow{max-width:760px}
 .problem p{font-family:var(--serif);font-size:clamp(24px,3vw,34px);line-height:1.35;letter-spacing:-.01em;margin:0}
-.meet{display:grid;grid-template-columns:minmax(220px,360px) 1fr;gap:56px;align-items:center}
-.meet-art{background:var(--sand);border-radius:50%;aspect-ratio:1;display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
-.meet-art img{width:78%}
+.meet{display:grid;grid-template-columns:minmax(0,560px) 1fr;gap:56px;align-items:center}
+.meet-art{display:block}
+.meet-art img{width:100%;border-radius:28px;aspect-ratio:1600/1125}
 .meet p.lede{max-width:34ch}
 .steps{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:32px;counter-reset:step}
 .steps li{counter-increment:step}
@@ -70,11 +70,12 @@ p{margin:0 0 1em}
 .faq details[open] summary::after{content:"\2212"}
 .faq details p{margin:0 0 22px;max-width:62ch;color:var(--ink-2)}
 .more{margin-top:28px}
-.final{background:var(--coral);text-align:center;padding:80px 0 0;overflow:hidden}
+.final{background:#FF3E30;text-align:center;padding:80px 0 0;overflow:hidden}
 .final h2{max-width:16ch;margin:0 auto 24px}
 .final .cta{align-items:center}
 .final .insta{color:var(--ink);font-weight:700}
-.final img.final-dash{width:250px;margin:40px auto 0}
+.final-art{display:block;max-width:1600px;margin:32px auto 0}
+.final-art img{width:100%;aspect-ratio:2240/1493}
 .site-footer{background:var(--ink);color:var(--sand);padding:32px 0;font-size:15px}
 .site-footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
 .site-footer nav{display:flex;gap:6px 18px;flex-wrap:wrap}
@@ -106,7 +107,6 @@ table.compare{width:100%;border-collapse:collapse;margin:16px 0 8px;font-size:16
   .hero-dash img{width:min(300px,78%)}
   .hero-body{padding:24px 0 56px}
   .meet{grid-template-columns:1fr;gap:32px}
-  .meet-art{max-width:300px}
   .steps{grid-template-columns:1fr;gap:48px}
   .phone{max-width:260px}
   .features{grid-template-columns:1fr}
